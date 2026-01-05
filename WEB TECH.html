@@ -1,0 +1,387 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Sahil Khan | Gen AI Portfolio</title>
+
+<style>
+/* ================= RESET ================= */
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+  font-family:'Segoe UI',Arial;
+}
+
+/* ================= VARIABLES ================= */
+:root{
+  --primary:#2563eb;
+  --secondary:#9333ea;
+  --dark:#0f172a;
+  --light:#f8fafc;
+  --gray:#64748b;
+}
+
+/* ================= BODY ================= */
+body{
+  background:linear-gradient(135deg,#74ebd5,#9face6);
+  color:#111;
+  line-height:1.7;
+}
+
+/* ================= HEADER ================= */
+header{
+  background:linear-gradient(90deg,var(--dark),#020617);
+  color:white;
+  padding:50px 20px;
+  text-align:center;
+}
+
+header h1{
+  font-size:42px;
+}
+
+header p{
+  margin-top:10px;
+  font-size:18px;
+  opacity:0.85;
+}
+
+/* ================= NAVBAR ================= */
+nav{
+  background:white;
+  position:sticky;
+  top:0;
+  z-index:100;
+  box-shadow:0 10px 20px rgba(0,0,0,0.2);
+}
+
+nav ul{
+  list-style:none;
+  display:flex;
+  justify-content:center;
+  flex-wrap:wrap;
+  padding:12px;
+}
+
+nav ul li{
+  margin:8px 16px;
+}
+
+nav ul li a{
+  text-decoration:none;
+  color:var(--dark);
+  font-weight:600;
+  transition:0.3s;
+}
+
+nav ul li a:hover{
+  color:var(--primary);
+}
+
+/* ================= SECTIONS ================= */
+.section{
+  background:white;
+  width:92%;
+  max-width:1200px;
+  margin:55px auto;
+  padding:45px;
+  border-radius:22px;
+  box-shadow:0 25px 45px rgba(0,0,0,0.15);
+}
+
+.section h2{
+  font-size:32px;
+  margin-bottom:20px;
+  color:var(--primary);
+}
+
+.subtitle{
+  color:var(--gray);
+  margin-bottom:15px;
+}
+
+/* ================= PROFILE ================= */
+.profile{
+  width:170px;
+  height:170px;
+  border-radius:50%;
+  border:6px solid var(--primary);
+  margin:20px auto;
+  display:block;
+  object-fit:cover;
+}
+
+/* ================= GRID & CARD ================= */
+.grid{
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(260px,1fr));
+  gap:25px;
+}
+
+.card{
+  background:#f1f5f9;
+  padding:25px;
+  border-radius:18px;
+  transition:0.4s;
+}
+
+.card:hover{
+  transform:translateY(-8px);
+  box-shadow:0 18px 35px rgba(0,0,0,0.2);
+}
+
+/* ================= BUTTON ================= */
+button{
+  background:linear-gradient(45deg,var(--primary),var(--secondary));
+  color:white;
+  border:none;
+  padding:12px 22px;
+  border-radius:10px;
+  cursor:pointer;
+  font-weight:bold;
+  transition:0.3s;
+}
+
+button:hover{
+  transform:scale(1.05);
+}
+
+/* ================= INPUT ================= */
+input, textarea{
+  width:100%;
+  padding:10px;
+  margin:6px 0 14px;
+  border-radius:8px;
+  border:1px solid #cbd5e1;
+}
+
+/* ================= PROGRESS ================= */
+.progress{
+  background:#e5e7eb;
+  border-radius:20px;
+  overflow:hidden;
+  margin-top:10px;
+}
+
+.progress div{
+  height:16px;
+  background:linear-gradient(90deg,var(--primary),var(--secondary));
+}
+
+/* ================= PROJECT BOX ================= */
+.project-box{
+  background:#dbeafe;
+  padding:15px;
+  border-radius:12px;
+  margin-top:12px;
+}
+
+/* ================= LIST ================= */
+ul.custom{
+  padding-left:20px;
+}
+
+ul.custom li{
+  margin:6px 0;
+}
+
+/* ================= FOOTER ================= */
+footer{
+  background:var(--dark);
+  color:white;
+  padding:25px;
+  text-align:center;
+  margin-top:60px;
+}
+
+/* ================= RESPONSIVE ================= */
+@media(max-width:600px){
+  header h1{font-size:30px;}
+  .section{padding:25px;}
+}
+</style>
+</head>
+
+<body>
+
+<header>
+  <h1>Sahil Khan</h1>
+  <p>Generative AI Enthusiast | JavaScript | Web Developer</p>
+</header>
+
+<nav>
+  <ul>
+    <li><a href="#about">About</a></li>
+    <li><a href="#education">Education</a></li>
+    <li><a href="#skills">Skills</a></li>
+    <li><a href="#projects">Projects</a></li>
+    <li><a href="#hobbies">Hobbies</a></li>
+    <li><a href="#contact">Contact</a></li>
+  </ul>
+</nav>
+
+<!-- ================= ABOUT ================= -->
+<section id="about" class="section">
+  <h2>About Me</h2>
+
+  <!-- YOUR IMAGE -->
+  <img src="imgg.c.jpeg" width="220px"height="250px">
+  
+
+
+
+
+
+  <p>
+    Hello! I'm <b>Sahil khan</b>, a passionate learner deeply interested
+    in the field of <b>Generative Artificial Intelligence</b> and modern web technologies.
+  </p>
+
+  <p>
+    I enjoy creating interactive and responsive websites using
+    <b>HTML, CSS, and JavaScript</b>. My goal is to combine creativity with
+    technology to build meaningful digital solutions.
+  </p>
+
+  <button onclick="showMoreAbout()">Read More</button>
+  <div id="moreAbout" class="project-box" style="display:none;"></div>
+</section>
+
+<!-- ================= EDUCATION ================= -->
+<section id="education" class="section">
+  <h2>Education</h2>
+  <table border="1" width="100%" cellpadding="10">
+    <tr style="background:#2563eb;color:white;">
+      <th>Qualification</th>
+      <th>Board</th>
+      <th>Status</th>
+    </tr>
+    <tr>
+      <td>10th</td>
+      <td>CBSE</td>
+      <td>Passed</td>
+    </tr>
+  </table>
+</section>
+
+<!-- ================= SKILLS ================= -->
+<section id="skills" class="section">
+  <h2>Skills & Interests</h2>
+  <div class="grid">
+
+    <div class="card">
+      <h3>Generative AI</h3>
+      <p>Prompt Engineering, AI Tools, Automation</p>
+      <div class="progress"><div style="width:78%"></div></div>
+    </div>
+
+    <div class="card">
+      <h3>JavaScript</h3>
+      <p>DOM, Events, Functions, innerHTML</p>
+      <div class="progress"><div style="width:85%"></div></div>
+    </div>
+
+    <div class="card">
+      <h3>Web Development</h3>
+      <p>HTML5, CSS3, Responsive UI</p>
+      <div class="progress"><div style="width:82%"></div></div>
+    </div>
+
+  </div>
+</section>
+
+<!-- ================= PROJECTS ================= -->
+<section id="projects" class="section">
+  <h2>JavaScript Mini Projects</h2>
+
+  <div class="grid">
+
+    <div class="card">
+      <h3>Calculator</h3>
+      <input id="n1" placeholder="Number 1">
+      <input id="n2" placeholder="Number 2">
+      <button onclick="calculate()">Add</button>
+      <div id="calcOut" class="project-box"></div>
+    </div>
+
+    <div class="card">
+      <h3>Counter App</h3>
+      <h1 id="counter">0</h1>
+      <button onclick="increase()">+</button>
+      <button onclick="decrease()">-</button>
+    </div>
+
+    <div class="card">
+      <h3>Number Checker</h3>
+      <input id="numCheck" placeholder="Enter number">
+      <button onclick="checkNum()">Check</button>
+      <div id="numResult"></div>
+    </div>
+
+    <div class="card">
+      <h3>To-Do List</h3>
+      <input id="todoInput" placeholder="New task">
+      <button onclick="addTodo()">Add</button>
+      <ul id="todoList" class="custom"></ul>
+    </div>
+
+  </div>
+</section>
+
+<!-- ================= HOBBIES ================= -->
+<section id="hobbies" class="section">
+  <h2>Hobbies</h2>
+  <ul class="custom">
+    <li>🏏 Playing Cricket</li>
+    <li>🎧 Listening to Music</li>
+    <li>👫 Enjoying time with Friends</li>
+  </ul>
+</section>
+
+<!-- ================= CONTACT ================= -->
+<section id="contact" class="section">
+  <h2>Contact Me</h2>
+  <input id="username" placeholder="Your Name">
+  <textarea placeholder="Your Message"></textarea>
+  <button onclick="submitForm()">Submit</button>
+</section>
+
+<footer>
+  <p>© 2025 Sahil Khan | All Units Combined Portfolio</p>
+</footer>
+
+<script>
+function showMoreAbout(){
+  moreAbout.style.display="block";
+  moreAbout.innerHTML =
+  "I continuously explore Generative AI, automation tools, and modern web development. "+
+  "I believe consistent learning and practice lead to success.";
+}
+
+function calculate(){
+  calcOut.innerHTML = "Result: <b>" + (Number(n1.value)+Number(n2.value)) + "</b>";
+}
+
+let count=0;
+function increase(){ counter.innerHTML=++count; }
+function decrease(){ counter.innerHTML=--count; }
+
+function checkNum(){
+  let n = Number(numCheck.value);
+  numResult.innerHTML = (n>0)?"Positive":(n<0)?"Negative":"Zero";
+}
+
+function addTodo(){
+  let li=document.createElement("li");
+  li.innerHTML=todoInput.value;
+  todoList.appendChild(li);
+}
+
+function submitForm(){
+  alert("Thank you "+username.value+"! Message sent.");
+}
+</script>
+
+</body>
+</html>
